@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>SchemeUserState</key>
+	<dict>
+		<key>Tremor-Alert-Buddy-IOS.xcscheme_^#shared#^_</key>
+		<dict>
+			<key>orderHint</key>
+			<integer>1</integer>
+		</dict>
+		<key>Tremor-Alert-Buddy.xcscheme_^#shared#^_</key>
+		<dict>
+			<key>orderHint</key>
+			<integer>0</integer>
+		</dict>
+		<key>TremorCareWatch 1.xcscheme_^#shared#^_</key>
+		<dict>
+			<key>orderHint</key>
+			<integer>2</integer>
+		</dict>
+		<key>TremorCareWatch.xcscheme_^#shared#^_</key>
+		<dict>
+			<key>orderHint</key>
+			<integer>0</integer>
+		</dict>
+		<key>TremorCareWatchIOS Watch App.xcscheme_^#shared#^_</key>
+		<dict>
+			<key>orderHint</key>
+			<integer>3</integer>
+		</dict>
+		<key>TremorCareWatchIOS Watch AppTests.xcscheme_^#shared#^_</key>
+		<dict>
+			<key>orderHint</key>
+			<integer>5</integer>
+		</dict>
+		<key>TremorCareWatchIOS.xcscheme_^#shared#^_</key>
+		<dict>
+			<key>orderHint</key>
+			<integer>4</integer>
+		</dict>
+	</dict>
+	<key>SuppressBuildableAutocreation</key>
+	<dict>
+		<key>B11FCE4E2F515E8900CD22E8</key>
+		<dict>
+			<key>primary</key>
+			<true/>
+		</dict>
+		<key>B11FCE5B2F51718600CD22E8</key>
+		<dict>
+			<key>primary</key>
+			<true/>
+		</dict>
+		<key>B11FCE602F51718600CD22E8</key>
+		<dict>
+			<key>primary</key>
+			<true/>
+		</dict>
+		<key>B11FCE6F2F51718900CD22E8</key>
+		<dict>
+			<key>primary</key>
+			<true/>
+		</dict>
+		<key>B11FCE792F51718900CD22E8</key>
+		<dict>
+			<key>primary</key>
+			<true/>
+		</dict>
+		<key>B11FCE922F5171BB00CD22E8</key>
+		<dict>
+			<key>primary</key>
+			<true/>
+		</dict>
+		<key>B11FCE9E2F5171BE00CD22E8</key>
+		<dict>
+			<key>primary</key>
+			<true/>
+		</dict>
+		<key>B11FCEA82F5171BE00CD22E8</key>
+		<dict>
+			<key>primary</key>
+			<true/>
+		</dict>
+		<key>B11FCEC32F5171BF00CD22E8</key>
+		<dict>
+			<key>primary</key>
+			<true/>
+		</dict>
+	</dict>
+</dict>
+</plist>

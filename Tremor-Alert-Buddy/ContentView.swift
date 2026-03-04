@@ -1,86 +1,91 @@
-//
-//  ContentView.swift
-//  Tremor-Alert-Buddy
-//
-//  Created by lakshiita kalyanasundaram on 2/26/26.
-//
-
 import SwiftUI
-import CoreData
 
 struct ContentView: View {
-    @Environment(\.managedObjectContext) private var viewContext
+    enum AppTab: Hashable {
+        case home
+        case monitor
+        case speak
+        case tasks
+        case contacts
+    }
 
-    @FetchRequest(
-        sortDescriptors: [NSSortDescriptor(keyPath: \Item.timestamp, ascending: true)],
-        animation: .default)
-    private var items: FetchedResults<Item>
+    @StateObject private var model = AppModel()
+    @State private var selectedTab: AppTab = .home
 
     var body: some View {
-        NavigationView {
-            List {
-                ForEach(items) { item in
-                    NavigationLink {
-                        Text("Item at \(item.timestamp!, formatter: itemFormatter)")
-                    } label: {
-                        Text(item.timestamp!, formatter: itemFormatter)
-                    }
-                }
-                .onDelete(perform: deleteItems)
-            }
-            .toolbar {
-                ToolbarItem(placement: .navigationBarTrailing) {
-                    EditButton()
-                }
-                ToolbarItem {
-                    Button(action: addItem) {
-                        Label("Add Item", systemImage: "plus")
-                    }
-                }
-            }
-            Text("Select an item")
-        }
-    }
-
-    private func addItem() {
-        withAnimation {
-            let newItem = Item(context: viewContext)
-            newItem.timestamp = Date()
-
-            do {
-                try viewContext.save()
-            } catch {
-                // Replace this implementation with code to handle the error appropriately.
-                // fatalError() causes the application to generate a crash log and terminate. You should not use this function in a shipping application, although it may be useful during development.
-                let nsError = error as NSError
-                fatalError("Unresolved error \(nsError), \(nsError.userInfo)")
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        Group {
+            if model.onboardingComplete {
+                RootTabView(selectedTab: $selectedTab)
+            } else {
+                OnboardingView()
             }
         }
-    }
-
-    private func deleteItems(offsets: IndexSet) {
-        withAnimation {
-            offsets.map { items[$0] }.forEach(viewContext.delete)
-
-            do {
-                try viewContext.save()
-            } catch {
-                // Replace this implementation with code to handle the error appropriately.
-                // fatalError() causes the application to generate a crash log and terminate. You should not use this function in a shipping application, although it may be useful during development.
-                let nsError = error as NSError
-                fatalError("Unresolved error \(nsError), \(nsError.userInfo)")
+        .environmentObject(model)
+        .preferredColorScheme(nil)
+        .onChange(of: selectedTab) { _, newTab in
+            if newTab == .home || newTab == .monitor {
+                model.startTremorEngineIfNeeded()
+            } else {
+                model.stopTremorEngine()
             }
         }
     }
 }
 
-private let itemFormatter: DateFormatter = {
-    let formatter = DateFormatter()
-    formatter.dateStyle = .short
-    formatter.timeStyle = .medium
-    return formatter
-}()
+private struct RootTabView: View {
+    @EnvironmentObject private var model: AppModel
+    @Binding var selectedTab: ContentView.AppTab
+
+    var body: some View {
+        TabView(selection: $selectedTab) {
+            DashboardView(selectedTab: $selectedTab)
+                .tag(ContentView.AppTab.home)
+                .tabItem {
+                    Label("Home", systemImage: "house.fill")
+                }
+
+            MonitorView()
+                .tag(ContentView.AppTab.monitor)
+                .tabItem {
+                    Label("Monitor", systemImage: "waveform.path.ecg")
+                }
+
+            SpeakView()
+                .tag(ContentView.AppTab.speak)
+                .tabItem {
+                    Label("Speak", systemImage: "message.fill")
+                }
+
+            TasksView()
+                .tag(ContentView.AppTab.tasks)
+                .tabItem {
+                    Label("Tasks", systemImage: "checklist")
+                }
+
+            ContactsView()
+                .tag(ContentView.AppTab.contacts)
+                .tabItem {
+                    Label("Contacts", systemImage: "person.2.fill")
+                }
+        }
+        .tint(.blue)
+        .task {
+            model.startTremorEngineIfNeeded()
+        }
+    }
+}
 
 #Preview {
-    ContentView().environment(\.managedObjectContext, PersistenceController.preview.container.viewContext)
+    ContentView()
 }

@@ -1,0 +1,1824 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B11FCE622F51718600CD22E8 /* TremorCareWatchIOS Watch App.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = B11FCE612F51718600CD22E8 /* TremorCareWatchIOS Watch App.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		B11FCEB62F5171BE00CD22E8 /* TremorCareWatchIOS Watch App.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = B11FCEB52F5171BE00CD22E8 /* TremorCareWatchIOS Watch App.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		B11FCE632F51718600CD22E8 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B13DBAC62F50AC4F0074E4E6 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B11FCE602F51718600CD22E8;
+			remoteInfo = "TremorCareWatchIOS Watch App";
+		};
+		B11FCE712F51718900CD22E8 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B13DBAC62F50AC4F0074E4E6 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B11FCE602F51718600CD22E8;
+			remoteInfo = "TremorCareWatchIOS Watch App";
+		};
+		B11FCE7B2F51718900CD22E8 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B13DBAC62F50AC4F0074E4E6 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B11FCE602F51718600CD22E8;
+			remoteInfo = "TremorCareWatchIOS Watch App";
+		};
+		B11FCEA02F5171BE00CD22E8 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B13DBAC62F50AC4F0074E4E6 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B11FCE922F5171BB00CD22E8;
+			remoteInfo = TremorCareWatchIOS;
+		};
+		B11FCEAA2F5171BE00CD22E8 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B13DBAC62F50AC4F0074E4E6 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B11FCE922F5171BB00CD22E8;
+			remoteInfo = TremorCareWatchIOS;
+		};
+		B11FCEB72F5171BE00CD22E8 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B13DBAC62F50AC4F0074E4E6 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B11FCEB42F5171BE00CD22E8;
+			remoteInfo = "TremorCareWatchIOS Watch App";
+		};
+		B11FCEC52F5171BF00CD22E8 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B13DBAC62F50AC4F0074E4E6 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B11FCEB42F5171BE00CD22E8;
+			remoteInfo = "TremorCareWatchIOS Watch App";
+		};
+		B11FCECF2F5171BF00CD22E8 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B13DBAC62F50AC4F0074E4E6 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B11FCEB42F5171BE00CD22E8;
+			remoteInfo = "TremorCareWatchIOS Watch App";
+		};
+		B13DBAE32F50AC520074E4E6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B13DBAC62F50AC4F0074E4E6 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B13DBACD2F50AC4F0074E4E6;
+			remoteInfo = "Tremor-Alert-Buddy";
+		};
+		B13DBAED2F50AC520074E4E6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B13DBAC62F50AC4F0074E4E6 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B13DBACD2F50AC4F0074E4E6;
+			remoteInfo = "Tremor-Alert-Buddy";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		B11FCE852F51718900CD22E8 /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				B11FCE622F51718600CD22E8 /* TremorCareWatchIOS Watch App.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B11FCED92F5171BF00CD22E8 /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				B11FCEB62F5171BE00CD22E8 /* TremorCareWatchIOS Watch App.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		B11FCE5C2F51718600CD22E8 /* TremorCareWatchIOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TremorCareWatchIOS.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B11FCE612F51718600CD22E8 /* TremorCareWatchIOS Watch App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "TremorCareWatchIOS Watch App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		B11FCE702F51718900CD22E8 /* TremorCareWatchIOS Watch AppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "TremorCareWatchIOS Watch AppTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		B11FCE7A2F51718900CD22E8 /* TremorCareWatchIOS Watch AppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "TremorCareWatchIOS Watch AppUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		B11FCE932F5171BB00CD22E8 /* TremorCareWatchIOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TremorCareWatchIOS.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B11FCE9F2F5171BE00CD22E8 /* TremorCareWatchIOSTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TremorCareWatchIOSTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		B11FCEA92F5171BE00CD22E8 /* TremorCareWatchIOSUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TremorCareWatchIOSUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		B11FCEB52F5171BE00CD22E8 /* TremorCareWatchIOS Watch App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "TremorCareWatchIOS Watch App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		B11FCEC42F5171BF00CD22E8 /* TremorCareWatchIOS Watch AppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "TremorCareWatchIOS Watch AppTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		B11FCECE2F5171BF00CD22E8 /* TremorCareWatchIOS Watch AppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "TremorCareWatchIOS Watch AppUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		B13DBACE2F50AC4F0074E4E6 /* Tremor-Alert-Buddy-IOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Tremor-Alert-Buddy-IOS.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		B13DBAE22F50AC520074E4E6 /* Tremor-Alert-Buddy-IOSTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Tremor-Alert-Buddy-IOSTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		B13DBAEC2F50AC520074E4E6 /* Tremor-Alert-Buddy-IOSUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Tremor-Alert-Buddy-IOSUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		B13DBAF42F50AC520074E4E6 /* Exceptions for "Tremor-Alert-Buddy" folder in "Tremor-Alert-Buddy-IOS" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = B13DBACD2F50AC4F0074E4E6 /* Tremor-Alert-Buddy-IOS */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		B11FCE942F5171BB00CD22E8 /* TremorCareWatchIOS */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = TremorCareWatchIOS;
+			sourceTree = "<group>";
+		};
+		B11FCEA22F5171BE00CD22E8 /* TremorCareWatchIOSTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = TremorCareWatchIOSTests;
+			sourceTree = "<group>";
+		};
+		B11FCEAC2F5171BE00CD22E8 /* TremorCareWatchIOSUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = TremorCareWatchIOSUITests;
+			sourceTree = "<group>";
+		};
+		B11FCEB92F5171BE00CD22E8 /* TremorCareWatchIOS Watch App */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "TremorCareWatchIOS Watch App";
+			sourceTree = "<group>";
+		};
+		B11FCEC72F5171BF00CD22E8 /* TremorCareWatchIOS Watch AppTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "TremorCareWatchIOS Watch AppTests";
+			sourceTree = "<group>";
+		};
+		B11FCED12F5171BF00CD22E8 /* TremorCareWatchIOS Watch AppUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "TremorCareWatchIOS Watch AppUITests";
+			sourceTree = "<group>";
+		};
+		B13DBAD02F50AC4F0074E4E6 /* Tremor-Alert-Buddy */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				B13DBAF42F50AC520074E4E6 /* Exceptions for "Tremor-Alert-Buddy" folder in "Tremor-Alert-Buddy-IOS" target */,
+			);
+			path = "Tremor-Alert-Buddy";
+			sourceTree = "<group>";
+		};
+		B13DBAEF2F50AC520074E4E6 /* Tremor-Alert-BuddyUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Tremor-Alert-BuddyUITests";
+			sourceTree = "<group>";
+		};
+		C1AA00012F60000100AABBCC /* Tremor-Alert-BuddyTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Tremor-Alert-BuddyTests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B11FCE5E2F51718600CD22E8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B11FCE6D2F51718900CD22E8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B11FCE772F51718900CD22E8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B11FCE902F5171BB00CD22E8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B11FCE9C2F5171BE00CD22E8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B11FCEA62F5171BE00CD22E8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B11FCEB22F5171BE00CD22E8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B11FCEC12F5171BF00CD22E8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B11FCECB2F5171BF00CD22E8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B13DBACB2F50AC4F0074E4E6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B13DBADF2F50AC520074E4E6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B13DBAE92F50AC520074E4E6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		B13DBAC52F50AC4F0074E4E6 = {
+			isa = PBXGroup;
+			children = (
+				B13DBAD02F50AC4F0074E4E6 /* Tremor-Alert-Buddy */,
+				C1AA00012F60000100AABBCC /* Tremor-Alert-BuddyTests */,
+				B13DBAEF2F50AC520074E4E6 /* Tremor-Alert-BuddyUITests */,
+				B11FCE942F5171BB00CD22E8 /* TremorCareWatchIOS */,
+				B11FCEA22F5171BE00CD22E8 /* TremorCareWatchIOSTests */,
+				B11FCEAC2F5171BE00CD22E8 /* TremorCareWatchIOSUITests */,
+				B11FCEB92F5171BE00CD22E8 /* TremorCareWatchIOS Watch App */,
+				B11FCEC72F5171BF00CD22E8 /* TremorCareWatchIOS Watch AppTests */,
+				B11FCED12F5171BF00CD22E8 /* TremorCareWatchIOS Watch AppUITests */,
+				B13DBACF2F50AC4F0074E4E6 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B13DBACF2F50AC4F0074E4E6 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B13DBACE2F50AC4F0074E4E6 /* Tremor-Alert-Buddy-IOS.app */,
+				B13DBAE22F50AC520074E4E6 /* Tremor-Alert-Buddy-IOSTests.xctest */,
+				B13DBAEC2F50AC520074E4E6 /* Tremor-Alert-Buddy-IOSUITests.xctest */,
+				B11FCE5C2F51718600CD22E8 /* TremorCareWatchIOS.app */,
+				B11FCE612F51718600CD22E8 /* TremorCareWatchIOS Watch App.app */,
+				B11FCE702F51718900CD22E8 /* TremorCareWatchIOS Watch AppTests.xctest */,
+				B11FCE7A2F51718900CD22E8 /* TremorCareWatchIOS Watch AppUITests.xctest */,
+				B11FCE932F5171BB00CD22E8 /* TremorCareWatchIOS.app */,
+				B11FCE9F2F5171BE00CD22E8 /* TremorCareWatchIOSTests.xctest */,
+				B11FCEA92F5171BE00CD22E8 /* TremorCareWatchIOSUITests.xctest */,
+				B11FCEB52F5171BE00CD22E8 /* TremorCareWatchIOS Watch App.app */,
+				B11FCEC42F5171BF00CD22E8 /* TremorCareWatchIOS Watch AppTests.xctest */,
+				B11FCECE2F5171BF00CD22E8 /* TremorCareWatchIOS Watch AppUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B11FCE5B2F51718600CD22E8 /* TremorCareWatchIOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B11FCE862F51718900CD22E8 /* Build configuration list for PBXNativeTarget "TremorCareWatchIOS" */;
+			buildPhases = (
+				B11FCE5A2F51718600CD22E8 /* Resources */,
+				B11FCE852F51718900CD22E8 /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B11FCE642F51718600CD22E8 /* PBXTargetDependency */,
+			);
+			name = TremorCareWatchIOS;
+			packageProductDependencies = (
+			);
+			productName = TremorCareWatchIOS;
+			productReference = B11FCE5C2F51718600CD22E8 /* TremorCareWatchIOS.app */;
+			productType = "com.apple.product-type.application.watchapp2-container";
+		};
+		B11FCE602F51718600CD22E8 /* TremorCareWatchIOS Watch App */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B11FCE822F51718900CD22E8 /* Build configuration list for PBXNativeTarget "TremorCareWatchIOS Watch App" */;
+			buildPhases = (
+				B11FCE5D2F51718600CD22E8 /* Sources */,
+				B11FCE5E2F51718600CD22E8 /* Frameworks */,
+				B11FCE5F2F51718600CD22E8 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "TremorCareWatchIOS Watch App";
+			packageProductDependencies = (
+			);
+			productName = "TremorCareWatchIOS Watch App";
+			productReference = B11FCE612F51718600CD22E8 /* TremorCareWatchIOS Watch App.app */;
+			productType = "com.apple.product-type.application";
+		};
+		B11FCE6F2F51718900CD22E8 /* TremorCareWatchIOS Watch AppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B11FCE892F51718900CD22E8 /* Build configuration list for PBXNativeTarget "TremorCareWatchIOS Watch AppTests" */;
+			buildPhases = (
+				B11FCE6C2F51718900CD22E8 /* Sources */,
+				B11FCE6D2F51718900CD22E8 /* Frameworks */,
+				B11FCE6E2F51718900CD22E8 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B11FCE722F51718900CD22E8 /* PBXTargetDependency */,
+			);
+			name = "TremorCareWatchIOS Watch AppTests";
+			packageProductDependencies = (
+			);
+			productName = "TremorCareWatchIOS Watch AppTests";
+			productReference = B11FCE702F51718900CD22E8 /* TremorCareWatchIOS Watch AppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		B11FCE792F51718900CD22E8 /* TremorCareWatchIOS Watch AppUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B11FCE8C2F51718900CD22E8 /* Build configuration list for PBXNativeTarget "TremorCareWatchIOS Watch AppUITests" */;
+			buildPhases = (
+				B11FCE762F51718900CD22E8 /* Sources */,
+				B11FCE772F51718900CD22E8 /* Frameworks */,
+				B11FCE782F51718900CD22E8 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B11FCE7C2F51718900CD22E8 /* PBXTargetDependency */,
+			);
+			name = "TremorCareWatchIOS Watch AppUITests";
+			packageProductDependencies = (
+			);
+			productName = "TremorCareWatchIOS Watch AppUITests";
+			productReference = B11FCE7A2F51718900CD22E8 /* TremorCareWatchIOS Watch AppUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		B11FCE922F5171BB00CD22E8 /* TremorCareWatchIOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B11FCEDA2F5171BF00CD22E8 /* Build configuration list for PBXNativeTarget "TremorCareWatchIOS" */;
+			buildPhases = (
+				B11FCE8F2F5171BB00CD22E8 /* Sources */,
+				B11FCE902F5171BB00CD22E8 /* Frameworks */,
+				B11FCE912F5171BB00CD22E8 /* Resources */,
+				B11FCED92F5171BF00CD22E8 /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B11FCEB82F5171BE00CD22E8 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				B11FCE942F5171BB00CD22E8 /* TremorCareWatchIOS */,
+			);
+			name = TremorCareWatchIOS;
+			packageProductDependencies = (
+			);
+			productName = TremorCareWatchIOS;
+			productReference = B11FCE932F5171BB00CD22E8 /* TremorCareWatchIOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+		B11FCE9E2F5171BE00CD22E8 /* TremorCareWatchIOSTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B11FCEDD2F5171BF00CD22E8 /* Build configuration list for PBXNativeTarget "TremorCareWatchIOSTests" */;
+			buildPhases = (
+				B11FCE9B2F5171BE00CD22E8 /* Sources */,
+				B11FCE9C2F5171BE00CD22E8 /* Frameworks */,
+				B11FCE9D2F5171BE00CD22E8 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B11FCEA12F5171BE00CD22E8 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				B11FCEA22F5171BE00CD22E8 /* TremorCareWatchIOSTests */,
+			);
+			name = TremorCareWatchIOSTests;
+			packageProductDependencies = (
+			);
+			productName = TremorCareWatchIOSTests;
+			productReference = B11FCE9F2F5171BE00CD22E8 /* TremorCareWatchIOSTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		B11FCEA82F5171BE00CD22E8 /* TremorCareWatchIOSUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B11FCEE02F5171BF00CD22E8 /* Build configuration list for PBXNativeTarget "TremorCareWatchIOSUITests" */;
+			buildPhases = (
+				B11FCEA52F5171BE00CD22E8 /* Sources */,
+				B11FCEA62F5171BE00CD22E8 /* Frameworks */,
+				B11FCEA72F5171BE00CD22E8 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B11FCEAB2F5171BE00CD22E8 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				B11FCEAC2F5171BE00CD22E8 /* TremorCareWatchIOSUITests */,
+			);
+			name = TremorCareWatchIOSUITests;
+			packageProductDependencies = (
+			);
+			productName = TremorCareWatchIOSUITests;
+			productReference = B11FCEA92F5171BE00CD22E8 /* TremorCareWatchIOSUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		B11FCEB42F5171BE00CD22E8 /* TremorCareWatchIOS Watch App */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B11FCED62F5171BF00CD22E8 /* Build configuration list for PBXNativeTarget "TremorCareWatchIOS Watch App" */;
+			buildPhases = (
+				B11FCEB12F5171BE00CD22E8 /* Sources */,
+				B11FCEB22F5171BE00CD22E8 /* Frameworks */,
+				B11FCEB32F5171BE00CD22E8 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				B11FCEB92F5171BE00CD22E8 /* TremorCareWatchIOS Watch App */,
+			);
+			name = "TremorCareWatchIOS Watch App";
+			packageProductDependencies = (
+			);
+			productName = "TremorCareWatchIOS Watch App";
+			productReference = B11FCEB52F5171BE00CD22E8 /* TremorCareWatchIOS Watch App.app */;
+			productType = "com.apple.product-type.application";
+		};
+		B11FCEC32F5171BF00CD22E8 /* TremorCareWatchIOS Watch AppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B11FCEE32F5171BF00CD22E8 /* Build configuration list for PBXNativeTarget "TremorCareWatchIOS Watch AppTests" */;
+			buildPhases = (
+				B11FCEC02F5171BF00CD22E8 /* Sources */,
+				B11FCEC12F5171BF00CD22E8 /* Frameworks */,
+				B11FCEC22F5171BF00CD22E8 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B11FCEC62F5171BF00CD22E8 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				B11FCEC72F5171BF00CD22E8 /* TremorCareWatchIOS Watch AppTests */,
+			);
+			name = "TremorCareWatchIOS Watch AppTests";
+			packageProductDependencies = (
+			);
+			productName = "TremorCareWatchIOS Watch AppTests";
+			productReference = B11FCEC42F5171BF00CD22E8 /* TremorCareWatchIOS Watch AppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		B11FCECD2F5171BF00CD22E8 /* TremorCareWatchIOS Watch AppUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B11FCEE62F5171BF00CD22E8 /* Build configuration list for PBXNativeTarget "TremorCareWatchIOS Watch AppUITests" */;
+			buildPhases = (
+				B11FCECA2F5171BF00CD22E8 /* Sources */,
+				B11FCECB2F5171BF00CD22E8 /* Frameworks */,
+				B11FCECC2F5171BF00CD22E8 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B11FCED02F5171BF00CD22E8 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				B11FCED12F5171BF00CD22E8 /* TremorCareWatchIOS Watch AppUITests */,
+			);
+			name = "TremorCareWatchIOS Watch AppUITests";
+			packageProductDependencies = (
+			);
+			productName = "TremorCareWatchIOS Watch AppUITests";
+			productReference = B11FCECE2F5171BF00CD22E8 /* TremorCareWatchIOS Watch AppUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		B13DBACD2F50AC4F0074E4E6 /* Tremor-Alert-Buddy-IOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B13DBAF52F50AC520074E4E6 /* Build configuration list for PBXNativeTarget "Tremor-Alert-Buddy-IOS" */;
+			buildPhases = (
+				B13DBACA2F50AC4F0074E4E6 /* Sources */,
+				B13DBACB2F50AC4F0074E4E6 /* Frameworks */,
+				B13DBACC2F50AC4F0074E4E6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				B13DBAD02F50AC4F0074E4E6 /* Tremor-Alert-Buddy */,
+			);
+			name = "Tremor-Alert-Buddy-IOS";
+			packageProductDependencies = (
+			);
+			productName = "Tremor-Alert-Buddy";
+			productReference = B13DBACE2F50AC4F0074E4E6 /* Tremor-Alert-Buddy-IOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+		B13DBAE12F50AC520074E4E6 /* Tremor-Alert-Buddy-IOSTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B13DBAFA2F50AC520074E4E6 /* Build configuration list for PBXNativeTarget "Tremor-Alert-Buddy-IOSTests" */;
+			buildPhases = (
+				B13DBADE2F50AC520074E4E6 /* Sources */,
+				B13DBADF2F50AC520074E4E6 /* Frameworks */,
+				B13DBAE02F50AC520074E4E6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B13DBAE42F50AC520074E4E6 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				C1AA00012F60000100AABBCC /* Tremor-Alert-BuddyTests */,
+			);
+			name = "Tremor-Alert-Buddy-IOSTests";
+			packageProductDependencies = (
+			);
+			productName = "Tremor-Alert-BuddyTests";
+			productReference = B13DBAE22F50AC520074E4E6 /* Tremor-Alert-Buddy-IOSTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		B13DBAEB2F50AC520074E4E6 /* Tremor-Alert-Buddy-IOSUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B13DBAFD2F50AC520074E4E6 /* Build configuration list for PBXNativeTarget "Tremor-Alert-Buddy-IOSUITests" */;
+			buildPhases = (
+				B13DBAE82F50AC520074E4E6 /* Sources */,
+				B13DBAE92F50AC520074E4E6 /* Frameworks */,
+				B13DBAEA2F50AC520074E4E6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B13DBAEE2F50AC520074E4E6 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				B13DBAEF2F50AC520074E4E6 /* Tremor-Alert-BuddyUITests */,
+			);
+			name = "Tremor-Alert-Buddy-IOSUITests";
+			packageProductDependencies = (
+			);
+			productName = "Tremor-Alert-BuddyUITests";
+			productReference = B13DBAEC2F50AC520074E4E6 /* Tremor-Alert-Buddy-IOSUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B13DBAC62F50AC4F0074E4E6 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2620;
+				LastUpgradeCheck = 2620;
+				TargetAttributes = {
+					B11FCE5B2F51718600CD22E8 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					B11FCE602F51718600CD22E8 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					B11FCE6F2F51718900CD22E8 = {
+						CreatedOnToolsVersion = 26.2;
+						TestTargetID = B11FCE602F51718600CD22E8;
+					};
+					B11FCE792F51718900CD22E8 = {
+						CreatedOnToolsVersion = 26.2;
+						TestTargetID = B11FCE602F51718600CD22E8;
+					};
+					B11FCE922F5171BB00CD22E8 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					B11FCE9E2F5171BE00CD22E8 = {
+						CreatedOnToolsVersion = 26.2;
+						TestTargetID = B11FCE922F5171BB00CD22E8;
+					};
+					B11FCEA82F5171BE00CD22E8 = {
+						CreatedOnToolsVersion = 26.2;
+						TestTargetID = B11FCE922F5171BB00CD22E8;
+					};
+					B11FCEB42F5171BE00CD22E8 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					B11FCEC32F5171BF00CD22E8 = {
+						CreatedOnToolsVersion = 26.2;
+						TestTargetID = B11FCEB42F5171BE00CD22E8;
+					};
+					B11FCECD2F5171BF00CD22E8 = {
+						CreatedOnToolsVersion = 26.2;
+						TestTargetID = B11FCEB42F5171BE00CD22E8;
+					};
+					B13DBACD2F50AC4F0074E4E6 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					B13DBAE12F50AC520074E4E6 = {
+						CreatedOnToolsVersion = 26.2;
+						TestTargetID = B13DBACD2F50AC4F0074E4E6;
+					};
+					B13DBAEB2F50AC520074E4E6 = {
+						CreatedOnToolsVersion = 26.2;
+						TestTargetID = B13DBACD2F50AC4F0074E4E6;
+					};
+				};
+			};
+			buildConfigurationList = B13DBAC92F50AC4F0074E4E6 /* Build configuration list for PBXProject "Tremor-Alert-Buddy-IOS" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = B13DBAC52F50AC4F0074E4E6;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = B13DBACF2F50AC4F0074E4E6 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B13DBACD2F50AC4F0074E4E6 /* Tremor-Alert-Buddy-IOS */,
+				B13DBAE12F50AC520074E4E6 /* Tremor-Alert-Buddy-IOSTests */,
+				B13DBAEB2F50AC520074E4E6 /* Tremor-Alert-Buddy-IOSUITests */,
+				B11FCE5B2F51718600CD22E8 /* TremorCareWatchIOS */,
+				B11FCE602F51718600CD22E8 /* TremorCareWatchIOS Watch App */,
+				B11FCE6F2F51718900CD22E8 /* TremorCareWatchIOS Watch AppTests */,
+				B11FCE792F51718900CD22E8 /* TremorCareWatchIOS Watch AppUITests */,
+				B11FCE922F5171BB00CD22E8 /* TremorCareWatchIOS */,
+				B11FCE9E2F5171BE00CD22E8 /* TremorCareWatchIOSTests */,
+				B11FCEA82F5171BE00CD22E8 /* TremorCareWatchIOSUITests */,
+				B11FCEB42F5171BE00CD22E8 /* TremorCareWatchIOS Watch App */,
+				B11FCEC32F5171BF00CD22E8 /* TremorCareWatchIOS Watch AppTests */,
+				B11FCECD2F5171BF00CD22E8 /* TremorCareWatchIOS Watch AppUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B11FCE5A2F51718600CD22E8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B11FCE5F2F51718600CD22E8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B11FCE6E2F51718900CD22E8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B11FCE782F51718900CD22E8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B11FCE912F5171BB00CD22E8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B11FCE9D2F5171BE00CD22E8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B11FCEA72F5171BE00CD22E8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B11FCEB32F5171BE00CD22E8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B11FCEC22F5171BF00CD22E8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B11FCECC2F5171BF00CD22E8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B13DBACC2F50AC4F0074E4E6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B13DBAE02F50AC520074E4E6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B13DBAEA2F50AC520074E4E6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B11FCE5D2F51718600CD22E8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B11FCE6C2F51718900CD22E8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B11FCE762F51718900CD22E8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B11FCE8F2F5171BB00CD22E8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B11FCE9B2F5171BE00CD22E8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B11FCEA52F5171BE00CD22E8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B11FCEB12F5171BE00CD22E8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B11FCEC02F5171BF00CD22E8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B11FCECA2F5171BF00CD22E8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B13DBACA2F50AC4F0074E4E6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B13DBADE2F50AC520074E4E6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B13DBAE82F50AC520074E4E6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		B11FCE642F51718600CD22E8 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B11FCE602F51718600CD22E8 /* TremorCareWatchIOS Watch App */;
+			targetProxy = B11FCE632F51718600CD22E8 /* PBXContainerItemProxy */;
+		};
+		B11FCE722F51718900CD22E8 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B11FCE602F51718600CD22E8 /* TremorCareWatchIOS Watch App */;
+			targetProxy = B11FCE712F51718900CD22E8 /* PBXContainerItemProxy */;
+		};
+		B11FCE7C2F51718900CD22E8 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B11FCE602F51718600CD22E8 /* TremorCareWatchIOS Watch App */;
+			targetProxy = B11FCE7B2F51718900CD22E8 /* PBXContainerItemProxy */;
+		};
+		B11FCEA12F5171BE00CD22E8 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B11FCE922F5171BB00CD22E8 /* TremorCareWatchIOS */;
+			targetProxy = B11FCEA02F5171BE00CD22E8 /* PBXContainerItemProxy */;
+		};
+		B11FCEAB2F5171BE00CD22E8 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B11FCE922F5171BB00CD22E8 /* TremorCareWatchIOS */;
+			targetProxy = B11FCEAA2F5171BE00CD22E8 /* PBXContainerItemProxy */;
+		};
+		B11FCEB82F5171BE00CD22E8 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B11FCEB42F5171BE00CD22E8 /* TremorCareWatchIOS Watch App */;
+			targetProxy = B11FCEB72F5171BE00CD22E8 /* PBXContainerItemProxy */;
+		};
+		B11FCEC62F5171BF00CD22E8 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B11FCEB42F5171BE00CD22E8 /* TremorCareWatchIOS Watch App */;
+			targetProxy = B11FCEC52F5171BF00CD22E8 /* PBXContainerItemProxy */;
+		};
+		B11FCED02F5171BF00CD22E8 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B11FCEB42F5171BE00CD22E8 /* TremorCareWatchIOS Watch App */;
+			targetProxy = B11FCECF2F5171BF00CD22E8 /* PBXContainerItemProxy */;
+		};
+		B13DBAE42F50AC520074E4E6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B13DBACD2F50AC4F0074E4E6 /* Tremor-Alert-Buddy-IOS */;
+			targetProxy = B13DBAE32F50AC520074E4E6 /* PBXContainerItemProxy */;
+		};
+		B13DBAEE2F50AC520074E4E6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B13DBACD2F50AC4F0074E4E6 /* Tremor-Alert-Buddy-IOS */;
+			targetProxy = B13DBAED2F50AC520074E4E6 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		B11FCE832F51718900CD22E8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 38U58PY7TB;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = TremorCareWatchIOS;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKWatchOnly = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = lakshiita.TremorCareWatchIOS.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 26.2;
+			};
+			name = Debug;
+		};
+		B11FCE842F51718900CD22E8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 38U58PY7TB;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = TremorCareWatchIOS;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKWatchOnly = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = lakshiita.TremorCareWatchIOS.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 26.2;
+			};
+			name = Release;
+		};
+		B11FCE872F51718900CD22E8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 38U58PY7TB;
+				INFOPLIST_KEY_CFBundleDisplayName = TremorCareWatchIOS;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = lakshiita.TremorCareWatchIOS;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		B11FCE882F51718900CD22E8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 38U58PY7TB;
+				INFOPLIST_KEY_CFBundleDisplayName = TremorCareWatchIOS;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = lakshiita.TremorCareWatchIOS;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		B11FCE8A2F51718900CD22E8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 38U58PY7TB;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "lakshiita.TremorCareWatchIOS-Watch-AppTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TremorCareWatchIOS Watch App.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/TremorCareWatchIOS Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 26.2;
+			};
+			name = Debug;
+		};
+		B11FCE8B2F51718900CD22E8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 38U58PY7TB;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "lakshiita.TremorCareWatchIOS-Watch-AppTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TremorCareWatchIOS Watch App.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/TremorCareWatchIOS Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 26.2;
+			};
+			name = Release;
+		};
+		B11FCE8D2F51718900CD22E8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 38U58PY7TB;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "lakshiita.TremorCareWatchIOS-Watch-AppUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_TARGET_NAME = "TremorCareWatchIOS Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 26.2;
+			};
+			name = Debug;
+		};
+		B11FCE8E2F51718900CD22E8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 38U58PY7TB;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "lakshiita.TremorCareWatchIOS-Watch-AppUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_TARGET_NAME = "TremorCareWatchIOS Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 26.2;
+			};
+			name = Release;
+		};
+		B11FCED72F5171BF00CD22E8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 38U58PY7TB;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = TremorCareWatchIOS;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = lakshiita.TremorCareWatchIOS;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = lakshiita.TremorCareWatchIOS.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 26.2;
+			};
+			name = Debug;
+		};
+		B11FCED82F5171BF00CD22E8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 38U58PY7TB;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = TremorCareWatchIOS;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = lakshiita.TremorCareWatchIOS;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = lakshiita.TremorCareWatchIOS.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 26.2;
+			};
+			name = Release;
+		};
+		B11FCEDB2F5171BF00CD22E8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 38U58PY7TB;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = TremorCareWatchIOS;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = lakshiita.TremorCareWatchIOS;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		B11FCEDC2F5171BF00CD22E8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 38U58PY7TB;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = TremorCareWatchIOS;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = lakshiita.TremorCareWatchIOS;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		B11FCEDE2F5171BF00CD22E8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 38U58PY7TB;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = lakshiita.TremorCareWatchIOSTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TremorCareWatchIOS.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/TremorCareWatchIOS";
+			};
+			name = Debug;
+		};
+		B11FCEDF2F5171BF00CD22E8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 38U58PY7TB;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = lakshiita.TremorCareWatchIOSTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TremorCareWatchIOS.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/TremorCareWatchIOS";
+			};
+			name = Release;
+		};
+		B11FCEE12F5171BF00CD22E8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 38U58PY7TB;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = lakshiita.TremorCareWatchIOSUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = TremorCareWatchIOS;
+			};
+			name = Debug;
+		};
+		B11FCEE22F5171BF00CD22E8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 38U58PY7TB;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = lakshiita.TremorCareWatchIOSUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = TremorCareWatchIOS;
+			};
+			name = Release;
+		};
+		B11FCEE42F5171BF00CD22E8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 38U58PY7TB;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "lakshiita.TremorCareWatchIOS-Watch-AppTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TremorCareWatchIOS Watch App.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/TremorCareWatchIOS Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 26.2;
+			};
+			name = Debug;
+		};
+		B11FCEE52F5171BF00CD22E8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 38U58PY7TB;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "lakshiita.TremorCareWatchIOS-Watch-AppTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TremorCareWatchIOS Watch App.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/TremorCareWatchIOS Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 26.2;
+			};
+			name = Release;
+		};
+		B11FCEE72F5171BF00CD22E8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 38U58PY7TB;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "lakshiita.TremorCareWatchIOS-Watch-AppUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_TARGET_NAME = "TremorCareWatchIOS Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 26.2;
+			};
+			name = Debug;
+		};
+		B11FCEE82F5171BF00CD22E8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 38U58PY7TB;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "lakshiita.TremorCareWatchIOS-Watch-AppUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_TARGET_NAME = "TremorCareWatchIOS Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 26.2;
+			};
+			name = Release;
+		};
+		B13DBAF62F50AC520074E4E6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Tremor-Alert-Buddy/Tremor_Alert_Buddy.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 38U58PY7TB;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Tremor-Alert-Buddy/Info.plist";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "lakshiita.Tremor-Alert-Buddy";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		B13DBAF72F50AC520074E4E6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Tremor-Alert-Buddy/Tremor_Alert_Buddy.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 38U58PY7TB;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Tremor-Alert-Buddy/Info.plist";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "lakshiita.Tremor-Alert-Buddy";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		B13DBAF82F50AC520074E4E6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 38U58PY7TB;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		B13DBAF92F50AC520074E4E6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 38U58PY7TB;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		B13DBAFB2F50AC520074E4E6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 38U58PY7TB;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "lakshiita.Tremor-Alert-BuddyTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Tremor-Alert-Buddy-IOS.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Tremor-Alert-Buddy-IOS";
+			};
+			name = Debug;
+		};
+		B13DBAFC2F50AC520074E4E6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 38U58PY7TB;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "lakshiita.Tremor-Alert-BuddyTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Tremor-Alert-Buddy-IOS.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Tremor-Alert-Buddy-IOS";
+			};
+			name = Release;
+		};
+		B13DBAFE2F50AC520074E4E6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 38U58PY7TB;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "lakshiita.Tremor-Alert-BuddyUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Tremor-Alert-Buddy";
+			};
+			name = Debug;
+		};
+		B13DBAFF2F50AC520074E4E6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 38U58PY7TB;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "lakshiita.Tremor-Alert-BuddyUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Tremor-Alert-Buddy";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		B11FCE822F51718900CD22E8 /* Build configuration list for PBXNativeTarget "TremorCareWatchIOS Watch App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B11FCE832F51718900CD22E8 /* Debug */,
+				B11FCE842F51718900CD22E8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B11FCE862F51718900CD22E8 /* Build configuration list for PBXNativeTarget "TremorCareWatchIOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B11FCE872F51718900CD22E8 /* Debug */,
+				B11FCE882F51718900CD22E8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B11FCE892F51718900CD22E8 /* Build configuration list for PBXNativeTarget "TremorCareWatchIOS Watch AppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B11FCE8A2F51718900CD22E8 /* Debug */,
+				B11FCE8B2F51718900CD22E8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B11FCE8C2F51718900CD22E8 /* Build configuration list for PBXNativeTarget "TremorCareWatchIOS Watch AppUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B11FCE8D2F51718900CD22E8 /* Debug */,
+				B11FCE8E2F51718900CD22E8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B11FCED62F5171BF00CD22E8 /* Build configuration list for PBXNativeTarget "TremorCareWatchIOS Watch App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B11FCED72F5171BF00CD22E8 /* Debug */,
+				B11FCED82F5171BF00CD22E8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B11FCEDA2F5171BF00CD22E8 /* Build configuration list for PBXNativeTarget "TremorCareWatchIOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B11FCEDB2F5171BF00CD22E8 /* Debug */,
+				B11FCEDC2F5171BF00CD22E8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B11FCEDD2F5171BF00CD22E8 /* Build configuration list for PBXNativeTarget "TremorCareWatchIOSTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B11FCEDE2F5171BF00CD22E8 /* Debug */,
+				B11FCEDF2F5171BF00CD22E8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B11FCEE02F5171BF00CD22E8 /* Build configuration list for PBXNativeTarget "TremorCareWatchIOSUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B11FCEE12F5171BF00CD22E8 /* Debug */,
+				B11FCEE22F5171BF00CD22E8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B11FCEE32F5171BF00CD22E8 /* Build configuration list for PBXNativeTarget "TremorCareWatchIOS Watch AppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B11FCEE42F5171BF00CD22E8 /* Debug */,
+				B11FCEE52F5171BF00CD22E8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B11FCEE62F5171BF00CD22E8 /* Build configuration list for PBXNativeTarget "TremorCareWatchIOS Watch AppUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B11FCEE72F5171BF00CD22E8 /* Debug */,
+				B11FCEE82F5171BF00CD22E8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B13DBAC92F50AC4F0074E4E6 /* Build configuration list for PBXProject "Tremor-Alert-Buddy-IOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B13DBAF82F50AC520074E4E6 /* Debug */,
+				B13DBAF92F50AC520074E4E6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B13DBAF52F50AC520074E4E6 /* Build configuration list for PBXNativeTarget "Tremor-Alert-Buddy-IOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B13DBAF62F50AC520074E4E6 /* Debug */,
+				B13DBAF72F50AC520074E4E6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B13DBAFA2F50AC520074E4E6 /* Build configuration list for PBXNativeTarget "Tremor-Alert-Buddy-IOSTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B13DBAFB2F50AC520074E4E6 /* Debug */,
+				B13DBAFC2F50AC520074E4E6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B13DBAFD2F50AC520074E4E6 /* Build configuration list for PBXNativeTarget "Tremor-Alert-Buddy-IOSUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B13DBAFE2F50AC520074E4E6 /* Debug */,
+				B13DBAFF2F50AC520074E4E6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = B13DBAC62F50AC4F0074E4E6 /* Project object */;
+}
